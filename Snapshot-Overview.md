@@ -18,6 +18,8 @@ This is a source snapshot of a configured OpenCode environment. It is useful for
 - reusing the published content as a baseline for another environment
 - documenting the exact asset mix used on the source machine
 
+If you want to reuse it on another computer, see [[Clone And Configure]].
+
 ## What the repository is not
 
 This is not a fully portable install bundle. Some files still reference:

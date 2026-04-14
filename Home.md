@@ -11,6 +11,7 @@ The repository captures a machine-specific OpenCode environment and preserves th
 - [[Snapshot Overview]]
 - [[Agents Commands Skills]]
 - [[MCP And Plugins]]
+- [[Clone And Configure]]
 
 ## Snapshot at a glance
 
